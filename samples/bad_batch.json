@@ -1,0 +1,14 @@
+[
+  {
+    "specversion": "1.0",
+    "id": "batch-1",
+    "source": "https://example.com/jobs",
+    "type": "com.example.job.done"
+  },
+  {
+    "specversion": "0.3",
+    "id": "batch-1",
+    "source": "https://example.com/jobs",
+    "type": "com.example.job.done"
+  }
+]

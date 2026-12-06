@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+set -eu
+cd "$(dirname "$0")"
+export PYTHONDONTWRITEBYTECODE=1
+python3 -B -m unittest discover -s tests -v
+python3 -B -m cloudevents_check samples/clean_event.json > /dev/null
+python3 -B -m cloudevents_check --json samples/clean_event.json > /dev/null
+python3 -B -m cloudevents_check samples/clean_http_binary.json > /dev/null
+for failing in samples/bad_envelope.json samples/bad_batch.json samples/bad_http_binary.json samples/bad_http_structured.json; do
+  status=0
+  python3 -B -m cloudevents_check "$failing" > /dev/null || status=$?
+  [ "$status" -eq 1 ]
+done
+status=0
+python3 -B -m cloudevents_check > /dev/null 2>&1 || status=$?
+[ "$status" -eq 2 ]
+[ -z "$(find . \( -name __pycache__ -o -name '*.pyc' \) -print)" ]
