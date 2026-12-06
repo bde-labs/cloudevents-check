@@ -1,0 +1,17 @@
+{
+  "method": "POST",
+  "path": "/events",
+  "headers": {
+    "Content-Type": "application/json",
+    "ce-specversion": "1.0",
+    "ce-id": "http-bin-bad-1",
+    "ce-source": "https://example.com/webhooks",
+    "ce-type": "com.example.webhook.received",
+    "ce-datacontenttype": "application/json",
+    "ce-subject": "overlong%C0%A0space",
+    "ce-note": "raw space"
+  },
+  "body": {
+    "ok": false
+  }
+}
