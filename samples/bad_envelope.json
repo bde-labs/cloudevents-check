@@ -1,0 +1,15 @@
+{
+  "specversion": "2.0",
+  "id": "evt-bad-0001",
+  "source": "/relative/orders",
+  "type": "com.example.order.created",
+  "dataschema": "/relative/schema.json",
+  "time": "2026-02-29T12:00:00Z",
+  "datacontenttype": "text/xml",
+  "Bad_Ext": 1.5,
+  "verylongextensionname1": 3000000000,
+  "data": {
+    "notAString": true
+  },
+  "data_base64": "not base64!"
+}

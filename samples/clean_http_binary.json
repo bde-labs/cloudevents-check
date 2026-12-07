@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/events",
+  "headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "ce-specversion": "1.0",
+    "ce-id": "http-bin-0001",
+    "ce-source": "https://example.com/webhooks",
+    "ce-type": "com.example.webhook.received",
+    "ce-subject": "Euro%20%E2%82%AC%20%F0%9F%98%80",
+    "ce-time": "2026-12-05T12:30:00+00:00"
+  },
+  "body": {
+    "status": "accepted"
+  }
+}
