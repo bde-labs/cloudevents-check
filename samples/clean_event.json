@@ -1,0 +1,16 @@
+{
+  "specversion": "1.0",
+  "id": "evt-2026-0001",
+  "source": "https://example.com/orders",
+  "type": "com.example.order.created",
+  "subject": "order-42",
+  "time": "2026-12-05T12:00:00Z",
+  "dataschema": "https://example.com/schemas/order.v1.json",
+  "datacontenttype": "application/json; charset=utf-8",
+  "traceflag": true,
+  "attempt": 1,
+  "data": {
+    "orderId": "order-42",
+    "items": 2
+  }
+}
